@@ -1,0 +1,32 @@
+name: Prepare complete public preview
+on:
+  push:
+    paths:
+      - media-manifest.json
+      - tools/fetch-media.py
+      - .github/workflows/preserve-media.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prepare-public-preview
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Restore public website media and verify SHA-256
+        run: python3 tools/fetch-media.py --manifest media-manifest.json --destination assets/media
+      - name: Preserve website media in this repository
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/media/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve complete verified public website media'
+            git push origin HEAD:main
+          fi

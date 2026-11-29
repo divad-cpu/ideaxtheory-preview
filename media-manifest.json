@@ -1,0 +1,700 @@
+{
+  "files": [
+    {
+      "filename": "eram-technical.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_f516953067d042c3b0274c87cedd70d8.pdf",
+      "size": 311571,
+      "sha256": "b9c71ce49a7f96662117e759edba2b70ac8a82ae6585e4a7a14a84ec71d0e29e"
+    },
+    {
+      "filename": "eram-product.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_e5361b64e7c242c3a833bbd0720136d8.pdf",
+      "size": 267364,
+      "sha256": "f1c42e4e64fe2d41753daee76e58389a1964f8086dae12381f353efe83510a39"
+    },
+    {
+      "filename": "eram-architecture.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_144bcd10ce404f3494a9ce206d27d8fc.pdf",
+      "size": 254180,
+      "sha256": "709981a913dea26892b536966f8afd8a213bc2962712a52719333439b87f69b6"
+    },
+    {
+      "filename": "dcc0a7_79e6214cd19340d68caf349ddb78dddb.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_79e6214cd19340d68caf349ddb78dddb.pdf",
+      "size": 221272,
+      "sha256": "8f5835de49aa89b3618669e1cbe8c7edab9d8383bdbde7c1421ec53d1c775c10"
+    },
+    {
+      "filename": "dcc0a7_666429d3fe3441b282b4f426f8a9d6ea.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_666429d3fe3441b282b4f426f8a9d6ea.pdf",
+      "size": 59199,
+      "sha256": "820d1a17d19125d21042e508929e84bc88a002a8f3b0de8688989a27f70e5074"
+    },
+    {
+      "filename": "dcc0a7_6fb25c25d9ef45f89d246792e9e39fcf.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_6fb25c25d9ef45f89d246792e9e39fcf.pdf",
+      "size": 145739,
+      "sha256": "06c799c7d3efd9c58d2096928464c17689c904075594769a733899629903e41c"
+    },
+    {
+      "filename": "dcc0a7_c78698bbbe464c7ba3cae72bc39fedd5.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_c78698bbbe464c7ba3cae72bc39fedd5.pdf",
+      "size": 73959,
+      "sha256": "e94627e923c0192e1b821eb98eadc53160e683eda56df058f694981dce74ca26"
+    },
+    {
+      "filename": "dcc0a7_f593d85323a14795901a083ca82ca9d7.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_f593d85323a14795901a083ca82ca9d7.pdf",
+      "size": 328221,
+      "sha256": "258502b17326611c0d708557570f75f28c8c2dbb26b968b7bd91b0b51e0f935a"
+    },
+    {
+      "filename": "dcc0a7_f9b828bc835845acbb7687208db876a7.docx",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_f9b828bc835845acbb7687208db876a7.docx",
+      "size": 16247,
+      "sha256": "3478b2753865c70f5bdd4a5450d5ee7ef960c9c58742d548d97b4be6c622eedb"
+    },
+    {
+      "filename": "dcc0a7_42563c8cf8674a90b18f9de07a787ae9.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_42563c8cf8674a90b18f9de07a787ae9.pdf",
+      "size": 58236,
+      "sha256": "f90342ce034aa61d631585b9e60bafb7d4abf9233b0b95e41b7eb56c511d9430"
+    },
+    {
+      "filename": "dcc0a7_5f2683fb69da4df7a70ed1b26c69e821.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_5f2683fb69da4df7a70ed1b26c69e821.pdf",
+      "size": 343294,
+      "sha256": "9f11c9a1290a944cf85f5f9c4e13eec40f2e416fa630727e10f652cb53cd26ff"
+    },
+    {
+      "filename": "dcc0a7_c134fa253a234ddebed68f307b3d46a0.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_c134fa253a234ddebed68f307b3d46a0.pdf",
+      "size": 341908,
+      "sha256": "be074d3fb9f57a151c5861d02f8590de90790e33914b40f70a992aa487bd106a"
+    },
+    {
+      "filename": "dcc0a7_8ff8891bfa994efc9f27e9d39b313f49.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_8ff8891bfa994efc9f27e9d39b313f49.pdf",
+      "size": 69347,
+      "sha256": "bb8abedf26745aa65cb36a0045e2621ab34a461ce2c6c0dfe0fcf09a9094b230"
+    },
+    {
+      "filename": "dcc0a7_4b7891fc043c4b4595c27ab0ffd7219a.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_4b7891fc043c4b4595c27ab0ffd7219a.pdf",
+      "size": 1079594,
+      "sha256": "d9640568020e6ca86dfdc84e9482053ab8bae47e58ef78644b484c7728188c3f"
+    },
+    {
+      "filename": "dcc0a7_eecfe64bba324f398f9b427351e0c148.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_eecfe64bba324f398f9b427351e0c148.pdf",
+      "size": 1008452,
+      "sha256": "49154b460094fddd9238020bbd26b3d90e0a3e1a683dbd709218c1ab2e9b4dd5"
+    },
+    {
+      "filename": "dcc0a7_7aa961b9bd4949369b9db6b0fa850ba8.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_7aa961b9bd4949369b9db6b0fa850ba8.pdf",
+      "size": 246202,
+      "sha256": "90a57cdf5ac7ebd828e5d76793e37078350c22ba1d6c706285a69e88c777456f"
+    },
+    {
+      "filename": "dcc0a7_e03825b79c2d47b5be5d56a5cae407a5.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_e03825b79c2d47b5be5d56a5cae407a5.pdf",
+      "size": 67385,
+      "sha256": "e3ce9048dd2d4f56dd7c274a5042e16a73af67968904e89914372823a2be0b1b"
+    },
+    {
+      "filename": "dcc0a7_2a09c0191fd34e9bb37e60bc2d719e04.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_2a09c0191fd34e9bb37e60bc2d719e04.pdf",
+      "size": 160313,
+      "sha256": "7162cd3ba7b4b02a63a2fcc286195c7398e5deb9f3b748f5e855e16e5355486e"
+    },
+    {
+      "filename": "dcc0a7_fe144290f0a246ee91f359820f295ab6.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_fe144290f0a246ee91f359820f295ab6.pdf",
+      "size": 140229,
+      "sha256": "3e343b6065349508531326c8c1767e3d5642b0ca9ecd8a306e91b8ffe64efe1e"
+    },
+    {
+      "filename": "dcc0a7_0b41df5a3f6f4dd4b5c2a2479796b4f7.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_0b41df5a3f6f4dd4b5c2a2479796b4f7.pdf",
+      "size": 89878673,
+      "sha256": "d559e3d08a8adce8b7ef442c2647cb938016e7c77f78ec2e1d9da72b244a9a47"
+    },
+    {
+      "filename": "dcc0a7_d8e5170186154cf393467eafb831b19d.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_d8e5170186154cf393467eafb831b19d.pdf",
+      "size": 126141,
+      "sha256": "067e5268f0a8ed8fd5c16d5f6ba4732bd396ee8cfad8227482d3b1a126a69802"
+    },
+    {
+      "filename": "dcc0a7_cb884c0ece624e9b8c859076b9530ab8.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_cb884c0ece624e9b8c859076b9530ab8.pdf",
+      "size": 662031,
+      "sha256": "7236aa693d0c9e0ebcf11423cfc8d300ae29e774b3e873e93f5789208af284a0"
+    },
+    {
+      "filename": "dcc0a7_ca72fa5d092d44269b48345265024d87.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_ca72fa5d092d44269b48345265024d87.pdf",
+      "size": 828611,
+      "sha256": "89e4eb8d949f0693cade49b192e10ab3151bae43daa52b2eebaa0e7b17b57d00"
+    },
+    {
+      "filename": "dcc0a7_a97a39e4f7894e54ba01c24d1a85aa07.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_a97a39e4f7894e54ba01c24d1a85aa07.pdf",
+      "size": 644238,
+      "sha256": "543eb33fb780665b03e0cc5145ba38c226c035e4529f273fc947fb5bfcfeb23a"
+    },
+    {
+      "filename": "dcc0a7_5b086df36f874d129259f7c9ea4b9431.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_5b086df36f874d129259f7c9ea4b9431.pdf",
+      "size": 1136340,
+      "sha256": "756335226d4b2cb743f710d24c39e7c41deac4ef8d2c3d1dcb8de10d86f84d25"
+    },
+    {
+      "filename": "dcc0a7_af716948de1b44ecb64ba06788cd148b.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_af716948de1b44ecb64ba06788cd148b.pdf",
+      "size": 2463745,
+      "sha256": "fed7001af6d3a8e9e3cb7d3184a5e75efb6985d08fd0d3bcba291fdd6c6fa234"
+    },
+    {
+      "filename": "dcc0a7_5a36206392f54afc8eee618bb1d30c27.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_5a36206392f54afc8eee618bb1d30c27.pdf",
+      "size": 2463751,
+      "sha256": "65d6976abfe5f03c6ebe05e7b1cf923e5d92424da943e3492387e80943bb6e60"
+    },
+    {
+      "filename": "dcc0a7_7be3169eae4040d1a2ca7ec48811f09c.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_7be3169eae4040d1a2ca7ec48811f09c.pdf",
+      "size": 518190,
+      "sha256": "84a1764215f994ba671c539a210427695ca553e7954ec1183700594cc33a262e"
+    },
+    {
+      "filename": "dcc0a7_17f702def64d4917bba67e917a8ecb33.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_17f702def64d4917bba67e917a8ecb33.pdf",
+      "size": 144615,
+      "sha256": "63709f4245ca7b786c4e88f8c7772cc1fe243ba41838a71ca912bd164bf2322d"
+    },
+    {
+      "filename": "dcc0a7_e99b5b2452ea45b19e20211fec20a7e9.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_e99b5b2452ea45b19e20211fec20a7e9.pdf",
+      "size": 138433,
+      "sha256": "8c0b37706cdbddf86f7a3c40dfa4ebd167e6817c5ac8deecbab6f9e7afc1ee4a"
+    },
+    {
+      "filename": "dcc0a7_4fddd4cba4de4c778b28c28c66c3a311.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_4fddd4cba4de4c778b28c28c66c3a311.pdf",
+      "size": 147202,
+      "sha256": "fa489502aa334b117b43c35af0af1642a8829a82e77687770bb7c53884c7906b"
+    },
+    {
+      "filename": "dcc0a7_255070e709bf4957881b4f673d26b245.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_255070e709bf4957881b4f673d26b245.pdf",
+      "size": 152314,
+      "sha256": "1edd89ba61db08d368b2a7e1a03e189e1f2d05169332563c8d85f8d04ed24b2d"
+    },
+    {
+      "filename": "dcc0a7_972fc76acc17464d99d5dc706af594f7.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_972fc76acc17464d99d5dc706af594f7.pdf",
+      "size": 92197,
+      "sha256": "7076c558f7c8bf9ce9d82a69b9ecea920ee3d78890cc216daab202050c7f20f9"
+    },
+    {
+      "filename": "dcc0a7_8a391e93305e4e7aba8603b59e172479.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_8a391e93305e4e7aba8603b59e172479.pdf",
+      "size": 89331,
+      "sha256": "aa43b681704084aedbed77cb87797a07600560be76cc3f16860be4fa1f672457"
+    },
+    {
+      "filename": "dcc0a7_b4643cd48a8f45d7bef8d0ff0d362256.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_b4643cd48a8f45d7bef8d0ff0d362256.pdf",
+      "size": 1519824,
+      "sha256": "907d0d7a82f58ce2d8886627900dfd452546b240284e4815e10937d3e5f5352b"
+    },
+    {
+      "filename": "dcc0a7_3d6f3eacc9814821baf8a089b4dd4085.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_3d6f3eacc9814821baf8a089b4dd4085.pdf",
+      "size": 1201057,
+      "sha256": "45b1d0d3e58eaa46567cea6f6f206005e7b56ea64186c246fcf448c4775f6a45"
+    },
+    {
+      "filename": "dcc0a7_0708d63fbcca45d880ce00f7cc2b5e0f.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_0708d63fbcca45d880ce00f7cc2b5e0f.pdf",
+      "size": 66124,
+      "sha256": "16217583a890e9ab0129d170af535fa883d60fccc3b996151e2da8656f3245cc"
+    },
+    {
+      "filename": "dcc0a7_c4f135650e094365ab432e4e5e11e423.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_c4f135650e094365ab432e4e5e11e423.pdf",
+      "size": 142957,
+      "sha256": "ccf967b04abd527278314bde7310942ce33dde6bf92420beed24da4eb3d7bcc6"
+    },
+    {
+      "filename": "dcc0a7_00e20d77ebc34fb093e29097d204b0d7.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_00e20d77ebc34fb093e29097d204b0d7.pdf",
+      "size": 132700,
+      "sha256": "88affd4a2ce29506958014726ce2ff0cb544f1acedf7766f45dcd6b988a8cb08"
+    },
+    {
+      "filename": "dcc0a7_ffefae8484f54ec0a69a8a44df47b676.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_ffefae8484f54ec0a69a8a44df47b676.pdf",
+      "size": 115023,
+      "sha256": "4067fc8745cf85566f11871bd074d1d70dff29daa0990ff75264ab8aebd47419"
+    },
+    {
+      "filename": "dcc0a7_02579b330d8e4530ae15b788135657b7.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_02579b330d8e4530ae15b788135657b7.pdf",
+      "size": 99533,
+      "sha256": "63c0839b4c8cc700bbefd97ec027734fd15e8fa2a415ffd48b5a7e1203326811"
+    },
+    {
+      "filename": "dcc0a7_ed80e42ef35d4ae9b18519b6d7415120.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_ed80e42ef35d4ae9b18519b6d7415120.pdf",
+      "size": 37610,
+      "sha256": "b561fa021e686dcc5493066d627e998cdca9bb0f002e10d79cde988d8011042d"
+    },
+    {
+      "filename": "dcc0a7_60a8bed4b39b496db460c1f3729fbaf5.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_60a8bed4b39b496db460c1f3729fbaf5.pdf",
+      "size": 296507,
+      "sha256": "54b1b72b83cb13fb1265aeb4aa85650cf0ee2feec7b62efbd3939da955a1dbd6"
+    },
+    {
+      "filename": "dcc0a7_2e1c85a6887343fdb8764018d0e11a61.pdf",
+      "url": "https://www.ideaxtheory.com/_files/ugd/dcc0a7_2e1c85a6887343fdb8764018d0e11a61.pdf",
+      "size": 165995,
+      "sha256": "41ec0fb76c57d5d3f6025da7b9941fa76461e21e3868a449109e4bd82a5a5458"
+    },
+    {
+      "filename": "11062b_2e6089e3edd14b7b9d53191ab7154c4e~mv2.jpg",
+      "size": 4895014,
+      "sha256": "5c5640fcfa4b072637b45accba971784cf7a98a7ad56778fa4ae3c193319fab7",
+      "url": "https://static.wixstatic.com/media/11062b_2e6089e3edd14b7b9d53191ab7154c4e~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_092c42efb34c438b88b29a4723ecb0f4~mv2.jpg",
+      "size": 412655,
+      "sha256": "623cec48b59e56344c2148e588c644df8eb68645a9ce5a94dd140ef22eae1201",
+      "url": "https://static.wixstatic.com/media/dcc0a7_092c42efb34c438b88b29a4723ecb0f4~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_12b3f13bb71644d883a92eac0e8bb31b~mv2.png",
+      "size": 1471420,
+      "sha256": "b52188b9feca64ce0c29e66fb8154a0801846b7d0a7d637ef10566ad32b51651",
+      "url": "https://static.wixstatic.com/media/dcc0a7_12b3f13bb71644d883a92eac0e8bb31b~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_1d24da571172455b91d70fd3f0bb8131~mv2.png",
+      "size": 1300034,
+      "sha256": "cc9e1529b2ca7bddb8c31aee68ef08f33d785401064a614119a80d6891676795",
+      "url": "https://static.wixstatic.com/media/dcc0a7_1d24da571172455b91d70fd3f0bb8131~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_1e9999d1cba54ca8b665743de85ae4de~mv2.jpg",
+      "size": 420621,
+      "sha256": "244df8cc8b675ac14b88c0b551698fd9aaece565467fb59b703151fe61bca620",
+      "url": "https://static.wixstatic.com/media/dcc0a7_1e9999d1cba54ca8b665743de85ae4de~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_26a861334caa4dc294e294673c5c099c~mv2.jpg",
+      "size": 361565,
+      "sha256": "b85e66683cf419881339c6f38f07fe8e2e572e0ab166e18660f97dd0704ffd48",
+      "url": "https://static.wixstatic.com/media/dcc0a7_26a861334caa4dc294e294673c5c099c~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_272b4dd93cb545f49272fb0032beb20e~mv2.png",
+      "size": 2635746,
+      "sha256": "437b825201189c4ae135466d63cb3dce43f8e5c00d38e09a710bd5d99e1e5c3e",
+      "url": "https://static.wixstatic.com/media/dcc0a7_272b4dd93cb545f49272fb0032beb20e~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_2848f6e4353e4b19bd3af324e1292c54~mv2.png",
+      "size": 2701917,
+      "sha256": "b6345e6b443c42024564cfb839dc1587f168d9db35105bd044ea41b179a2d679",
+      "url": "https://static.wixstatic.com/media/dcc0a7_2848f6e4353e4b19bd3af324e1292c54~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_2a5fbb84b80b476bbf670228235b2cd2~mv2.jpg",
+      "size": 345596,
+      "sha256": "8a82fd2c0f7b37e5682255b021f0e9b691bb5fd1b3c2d6976810709b4ba9f105",
+      "url": "https://static.wixstatic.com/media/dcc0a7_2a5fbb84b80b476bbf670228235b2cd2~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_2f7b32bc7cf24c53b6a8b38e6e4622fa~mv2.jpg",
+      "size": 412655,
+      "sha256": "623cec48b59e56344c2148e588c644df8eb68645a9ce5a94dd140ef22eae1201",
+      "url": "https://static.wixstatic.com/media/dcc0a7_2f7b32bc7cf24c53b6a8b38e6e4622fa~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_37ed738d9ffb41d8b9ef15d40afe1edb~mv2.png",
+      "size": 1795255,
+      "sha256": "9220d4f17df9079f6d1f1bbb0cdbff1a1746c95db2ac161353226fd7f2c9e3fb",
+      "url": "https://static.wixstatic.com/media/dcc0a7_37ed738d9ffb41d8b9ef15d40afe1edb~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_3a43a0a38975423f9d113807aa5f9c83~mv2.jpg",
+      "size": 440410,
+      "sha256": "05958fa4a2e267e402df5ba1e9f879e66e9fca3c6c1df0de0172f4e27c77f7f3",
+      "url": "https://static.wixstatic.com/media/dcc0a7_3a43a0a38975423f9d113807aa5f9c83~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_3b1801753cfe468688fde5eb8da76263~mv2.png",
+      "size": 1939636,
+      "sha256": "53defad3e8a2c1786b441a19cf2e4525323fbf3351bbda72d922439df03141cf",
+      "url": "https://static.wixstatic.com/media/dcc0a7_3b1801753cfe468688fde5eb8da76263~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_3bc42676b1854b6cac91c948b9494877~mv2.jpg",
+      "size": 227610,
+      "sha256": "260619b41bbc5998bba1cd78b8c46d7f9758a008249c12a604bcd0c5b2ee33b7",
+      "url": "https://static.wixstatic.com/media/dcc0a7_3bc42676b1854b6cac91c948b9494877~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_4a0d2dc98372427fadfd2fe390e501ef~mv2.png",
+      "size": 1305339,
+      "sha256": "1848a579a00b5ab979b8ceaf3607587128e7489c25aa00cb60dbd27a6473ef7b",
+      "url": "https://static.wixstatic.com/media/dcc0a7_4a0d2dc98372427fadfd2fe390e501ef~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_53d1c5ace6d64e7ba0b461d43a9318b8~mv2.jpg",
+      "size": 350490,
+      "sha256": "0eeef9d0b57445e71541caa50aa79528b73ece6f6ee56e879a106c23fc0a94a8",
+      "url": "https://static.wixstatic.com/media/dcc0a7_53d1c5ace6d64e7ba0b461d43a9318b8~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_5f2d1ba3c5a7466682da667a4374e9ff~mv2.jpg",
+      "size": 366472,
+      "sha256": "cfb7c9e6fe4b3572a8818149c037a54f2a345d1d6a1b769120d949af9ce56be9",
+      "url": "https://static.wixstatic.com/media/dcc0a7_5f2d1ba3c5a7466682da667a4374e9ff~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_6a508fa7ddcf4cd9974824a1e0ba732e~mv2.jpg",
+      "size": 420621,
+      "sha256": "244df8cc8b675ac14b88c0b551698fd9aaece565467fb59b703151fe61bca620",
+      "url": "https://static.wixstatic.com/media/dcc0a7_6a508fa7ddcf4cd9974824a1e0ba732e~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_6a8177ba4b4b4e4fbd46d721dace83a6~mv2.jpg",
+      "size": 394336,
+      "sha256": "92709775ec4642d683bf1c8e66ab205ea0a4d40b51bcd43029e475495e559d8d",
+      "url": "https://static.wixstatic.com/media/dcc0a7_6a8177ba4b4b4e4fbd46d721dace83a6~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_6ae9bb6a5c0d43209c00b6ba597b05d3~mv2.png",
+      "size": 1582596,
+      "sha256": "9561d2ca2f232998cc27efcbc60b6836c8035204b43d856c11851e2f8453fdca",
+      "url": "https://static.wixstatic.com/media/dcc0a7_6ae9bb6a5c0d43209c00b6ba597b05d3~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_6cce4586cfdf4fbba522dce92a0bf408~mv2.png",
+      "size": 1773078,
+      "sha256": "2bbf44c1b225c5a8fce6a3d641f84c8347a18c8f15c0be5b3b767534e49739ed",
+      "url": "https://static.wixstatic.com/media/dcc0a7_6cce4586cfdf4fbba522dce92a0bf408~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_741f2ee2f50147878085a4bc6f1f348a~mv2.jpg",
+      "size": 350490,
+      "sha256": "0eeef9d0b57445e71541caa50aa79528b73ece6f6ee56e879a106c23fc0a94a8",
+      "url": "https://static.wixstatic.com/media/dcc0a7_741f2ee2f50147878085a4bc6f1f348a~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_74d7dbc7654a49c780657b841fba4f9a~mv2.png",
+      "size": 1579745,
+      "sha256": "9938835b4cecbfa862cc584f8b2f0997d3f5b60df88fb67d0a71dc1c3e45f3d6",
+      "url": "https://static.wixstatic.com/media/dcc0a7_74d7dbc7654a49c780657b841fba4f9a~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_8239bdecca14492b9274cba91c89617e~mv2.jpg",
+      "size": 325107,
+      "sha256": "fb76528ce0ee892d258333b503f99747669bea55346fe9d7b206dac5d876912f",
+      "url": "https://static.wixstatic.com/media/dcc0a7_8239bdecca14492b9274cba91c89617e~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_85ff6c1f8c1a45678ee72a0ea60219fe~mv2.jpg",
+      "size": 325107,
+      "sha256": "fb76528ce0ee892d258333b503f99747669bea55346fe9d7b206dac5d876912f",
+      "url": "https://static.wixstatic.com/media/dcc0a7_85ff6c1f8c1a45678ee72a0ea60219fe~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_93c5459759db4d8d8fbd706723ef3a59~mv2.jpg",
+      "size": 345596,
+      "sha256": "8a82fd2c0f7b37e5682255b021f0e9b691bb5fd1b3c2d6976810709b4ba9f105",
+      "url": "https://static.wixstatic.com/media/dcc0a7_93c5459759db4d8d8fbd706723ef3a59~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_946baca97abc40409301d656ba119461~mv2.jpg",
+      "size": 394336,
+      "sha256": "92709775ec4642d683bf1c8e66ab205ea0a4d40b51bcd43029e475495e559d8d",
+      "url": "https://static.wixstatic.com/media/dcc0a7_946baca97abc40409301d656ba119461~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_9f6bc6b1ef674266bc233022438f23d2~mv2.jpg",
+      "size": 697654,
+      "sha256": "62e3f22467b14e2e513d8d7ca262c26521d77d567009c5623a62c5b4c49ec6af",
+      "url": "https://static.wixstatic.com/media/dcc0a7_9f6bc6b1ef674266bc233022438f23d2~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_a81f31420e3d49858df433b483d203cd~mv2.jpg",
+      "size": 208949,
+      "sha256": "c38d58a78eeabbe8c18e0979c425f9aecda080254c608a521b526e964434997d",
+      "url": "https://static.wixstatic.com/media/dcc0a7_a81f31420e3d49858df433b483d203cd~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_a8fc4506f45842b6bd502013752f38ef~mv2.png",
+      "size": 50532,
+      "sha256": "2b3122c518057df1fde4b7a2806fc2a7ebdefd346d2cc85f5160066a4ae231b7",
+      "url": "https://static.wixstatic.com/media/dcc0a7_a8fc4506f45842b6bd502013752f38ef~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_aa718b1a4d994914a148ac974676f536~mv2.jpg",
+      "size": 328954,
+      "sha256": "22f57e3761a7b531811eef54d257cd804ad1d2c77c5a102b11ff4cec6334aa64",
+      "url": "https://static.wixstatic.com/media/dcc0a7_aa718b1a4d994914a148ac974676f536~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_b07877d1dd5940488b935bd8aa080775~mv2.jpg",
+      "size": 208949,
+      "sha256": "c38d58a78eeabbe8c18e0979c425f9aecda080254c608a521b526e964434997d",
+      "url": "https://static.wixstatic.com/media/dcc0a7_b07877d1dd5940488b935bd8aa080775~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_b340ab5b4dc14383acf658079911ac69~mv2.webp",
+      "size": 575096,
+      "sha256": "8ad370aeb968333d3eadcb6120508f394b5b07da608ff2e351a2d9f3fff49288",
+      "url": "https://static.wixstatic.com/media/dcc0a7_b340ab5b4dc14383acf658079911ac69~mv2.webp"
+    },
+    {
+      "filename": "dcc0a7_bcc9c728ae544af0ba33b992cb04ccc0~mv2.png",
+      "size": 2530204,
+      "sha256": "05c2677584ec0ae142fbc5b67cf824522be792e055b99d984c8a192185e69b5f",
+      "url": "https://static.wixstatic.com/media/dcc0a7_bcc9c728ae544af0ba33b992cb04ccc0~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_bfdb259b70d6452297ac1bf1f5b1c75e~mv2.jpg",
+      "size": 328954,
+      "sha256": "22f57e3761a7b531811eef54d257cd804ad1d2c77c5a102b11ff4cec6334aa64",
+      "url": "https://static.wixstatic.com/media/dcc0a7_bfdb259b70d6452297ac1bf1f5b1c75e~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_c3f84190403b4156b13e1250fd7fdb3e~mv2.webp",
+      "size": 679802,
+      "sha256": "3396ea2ce4f3d831310c8a26e92d343ba4dda81a767c7d40778035d82b18c0a9",
+      "url": "https://static.wixstatic.com/media/dcc0a7_c3f84190403b4156b13e1250fd7fdb3e~mv2.webp"
+    },
+    {
+      "filename": "dcc0a7_c451c10389f24d08ae84ae565307e681~mv2.jpg",
+      "size": 361565,
+      "sha256": "b85e66683cf419881339c6f38f07fe8e2e572e0ab166e18660f97dd0704ffd48",
+      "url": "https://static.wixstatic.com/media/dcc0a7_c451c10389f24d08ae84ae565307e681~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_c5bb2446c9c14242991f7179f6426ca7~mv2.webp",
+      "size": 888972,
+      "sha256": "ac69e2bb8a9bb025897dae6721c73e58855b7e7649ba9c461641e234ad650be8",
+      "url": "https://static.wixstatic.com/media/dcc0a7_c5bb2446c9c14242991f7179f6426ca7~mv2.webp"
+    },
+    {
+      "filename": "dcc0a7_c6fb3055276c4b2c87b455eaecff0275~mv2.jpeg",
+      "size": 173252,
+      "sha256": "314976c25a66ccbddcb13078e2934fbfd30fc0b50d010087eed973e358afe5a7",
+      "url": "https://static.wixstatic.com/media/dcc0a7_c6fb3055276c4b2c87b455eaecff0275~mv2.jpeg"
+    },
+    {
+      "filename": "dcc0a7_c7f62213fc714529ab908560d2a84e7f~mv2.jpg",
+      "size": 366472,
+      "sha256": "cfb7c9e6fe4b3572a8818149c037a54f2a345d1d6a1b769120d949af9ce56be9",
+      "url": "https://static.wixstatic.com/media/dcc0a7_c7f62213fc714529ab908560d2a84e7f~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_dbe0fc3bdd3048d1b22cfe5958478209~mv2.png",
+      "size": 2611155,
+      "sha256": "a3b27ed13ed9a676b0be138f3d4e39758213a1a851236edfe93c29f8154d4ca1",
+      "url": "https://static.wixstatic.com/media/dcc0a7_dbe0fc3bdd3048d1b22cfe5958478209~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_de6f623e8e92401481f3fac5b71230f1~mv2.png",
+      "size": 2334362,
+      "sha256": "868a93e3253fafdce954baccc1f716fea522655c48226b790e6d8c8393b84994",
+      "url": "https://static.wixstatic.com/media/dcc0a7_de6f623e8e92401481f3fac5b71230f1~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_ea1063cbc3954acf903ff4118bfc5ce3~mv2.jpg",
+      "size": 458397,
+      "sha256": "0320c417cc4a566119795975634b8453a95a7e1ec938f3b8586949acb340d4ba",
+      "url": "https://static.wixstatic.com/media/dcc0a7_ea1063cbc3954acf903ff4118bfc5ce3~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_fce2d1466fff4c68bcbe36d401ee745f~mv2.png",
+      "size": 2559188,
+      "sha256": "3accbc2d194666ed07757c699bc21a89d742ebe15b83d5f6f34be76f0eaf18a5",
+      "url": "https://static.wixstatic.com/media/dcc0a7_fce2d1466fff4c68bcbe36d401ee745f~mv2.png"
+    },
+    {
+      "filename": "dcc0a7_ff644db5f8d64580a4cc77193c425db9~mv2.jpg",
+      "size": 458397,
+      "sha256": "0320c417cc4a566119795975634b8453a95a7e1ec938f3b8586949acb340d4ba",
+      "url": "https://static.wixstatic.com/media/dcc0a7_ff644db5f8d64580a4cc77193c425db9~mv2.jpg"
+    },
+    {
+      "filename": "dcc0a7_001bd2e0a83941e4b9820284b658e3f7.mp3",
+      "size": 34632234,
+      "sha256": "475f53c8896c7932847715446351b1bf9a971b37ddfc4aef76df14d2e2344a7a",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_001bd2e0a83941e4b9820284b658e3f7.mp3"
+    },
+    {
+      "filename": "dcc0a7_0c3319360e814e9dbf12261cdc1414b8-320.mp3",
+      "size": 10725645,
+      "sha256": "1cdfd440636a3c11ae7a6d6e8c163da54780245a71b008a7c37bb379249d6f87",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_0c3319360e814e9dbf12261cdc1414b8-320.mp3"
+    },
+    {
+      "filename": "dcc0a7_177a4948d9064c46bf8afa03ecec4a3b.mp3",
+      "size": 17321734,
+      "sha256": "349cddaaac2b8d26ea4fc1d0ff95f0f11b1d3566d17b7c33b5cf44df4c986d2f",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_177a4948d9064c46bf8afa03ecec4a3b.mp3"
+    },
+    {
+      "filename": "dcc0a7_31edcdaf350b487593f372b455a991c9.mp3",
+      "size": 23075151,
+      "sha256": "abc49cfe30c3ea633cd68be920f8922ce0e077cbfb540d71c11d13a24b3d63c8",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_31edcdaf350b487593f372b455a991c9.mp3"
+    },
+    {
+      "filename": "dcc0a7_353b66bf34c148e69a950c8a81041309.mp3",
+      "size": 30539484,
+      "sha256": "e56ecfd9e1acb47c7e16b3510cc4727cbd14a6e44217ccc7e8cb25192480aa59",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_353b66bf34c148e69a950c8a81041309.mp3"
+    },
+    {
+      "filename": "dcc0a7_43bfbf2ede3849c2ab32bcb8b560a701.mp3",
+      "size": 33427791,
+      "sha256": "615393b9c1565c50d58689ff3baac830293974be7c8bb0f43fdcfd43aa2f05a3",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_43bfbf2ede3849c2ab32bcb8b560a701.mp3"
+    },
+    {
+      "filename": "dcc0a7_454b23eb74ac4eda9e6c370eaf96a88d-320.mp3",
+      "size": 18408045,
+      "sha256": "82e5b43a9b707cecd2d963fd3b2d779a28ba7d26964a78baaf96b25e9d6eef1d",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_454b23eb74ac4eda9e6c370eaf96a88d-320.mp3"
+    },
+    {
+      "filename": "dcc0a7_471c98585e3541898260c527f577d351.mp3",
+      "size": 13916830,
+      "sha256": "bfb2238e45c6d233461a05e71425a5ea046de4ce016fa1ca0b16effff67f648a",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_471c98585e3541898260c527f577d351.mp3"
+    },
+    {
+      "filename": "dcc0a7_494f4712663f4789a7f2bee11b9b92b3-320.mp3",
+      "size": 7141005,
+      "sha256": "e5388e9fdd169e539e0622745d350da80411cca2b82c20e27dd1315badbddfd1",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_494f4712663f4789a7f2bee11b9b92b3-320.mp3"
+    },
+    {
+      "filename": "dcc0a7_4fe1444d01bc48f1bbdda7bc176d7732.mp3",
+      "size": 38782568,
+      "sha256": "c9a7623ca572b599d1fac3fac0c9f83a1db252001f398f36586cf302f1a66c5c",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_4fe1444d01bc48f1bbdda7bc176d7732.mp3"
+    },
+    {
+      "filename": "dcc0a7_6072f12f1f3b44fd86935018b9afcad5.mp3",
+      "size": 36098550,
+      "sha256": "4498404c09ed350755b5b2824e30a46e3a9b91c7da5ec0ab74a280f559dd031a",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_6072f12f1f3b44fd86935018b9afcad5.mp3"
+    },
+    {
+      "filename": "dcc0a7_650532b364af4f0791d7842745693add.mp3",
+      "size": 28010413,
+      "sha256": "c5b857c569742a11ecab1be6bef105a8e2507c64dac4bd8baa3d2931601bcaa4",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_650532b364af4f0791d7842745693add.mp3"
+    },
+    {
+      "filename": "dcc0a7_6c71d992ebb54c02b60317215bc6c468.mp4",
+      "size": 24929589,
+      "sha256": "4fb4dda8237a3b51d89a36b5c3759bdd096634d9557cc17ebdfae5109df0990b",
+      "url": "https://video.wixstatic.com/video/dcc0a7_6c71d992ebb54c02b60317215bc6c468/720p/mp4/file.mp4"
+    },
+    {
+      "filename": "dcc0a7_77658794bd4b4214886985ff9f86f2fd.mp3",
+      "size": 27475008,
+      "sha256": "a4914aa815d5dbd6886155bf45c585f4fde09900f921d0c4887484e206e59b36",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_77658794bd4b4214886985ff9f86f2fd.mp3"
+    },
+    {
+      "filename": "dcc0a7_77849092a0964238937eab9786933f6a.mp3",
+      "size": 31360774,
+      "sha256": "64d6f9e65563188da08a4beec7dd6fa00991eab576947ed31ca940a26a41632f",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_77849092a0964238937eab9786933f6a.mp3"
+    },
+    {
+      "filename": "dcc0a7_794134b8d42845528e03989e2050ac2b.mp3",
+      "size": 34525561,
+      "sha256": "39ab4a18c95acb1d685759232baa5532818c42d3446dae9cc118637c6d8d61a8",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_794134b8d42845528e03989e2050ac2b.mp3"
+    },
+    {
+      "filename": "dcc0a7_807cdd5de4a64cd7aca071ae7c54682c-320.mp3",
+      "size": 12224205,
+      "sha256": "dcf4b39a11a38e27f6cb11d7ecdcaf2e46ceac988fc46d396d31d8b174070625",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_807cdd5de4a64cd7aca071ae7c54682c-320.mp3"
+    },
+    {
+      "filename": "dcc0a7_8a7e336e15344ddba05ea6e0f344b0d4.mp3",
+      "size": 27644908,
+      "sha256": "b28f2c9a3b63fd0e20a443177e1891fcc21c643339a1537fb0111f774a10840d",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_8a7e336e15344ddba05ea6e0f344b0d4.mp3"
+    },
+    {
+      "filename": "dcc0a7_976221c279dc44a8a870e23e32fdcea7.mp4",
+      "size": 22499726,
+      "sha256": "bd5775b5eb9f296f6817436e042ca24e40f170aeae8c7cb7924f62099b0e0fb8",
+      "url": "https://video.wixstatic.com/video/dcc0a7_976221c279dc44a8a870e23e32fdcea7/720p/mp4/file.mp4"
+    },
+    {
+      "filename": "dcc0a7_a0ff9fcdc62344c98b6e2e2142c9c791.mp3",
+      "size": 28004771,
+      "sha256": "b77193d3451bcc3a0cdd3ab7667d06db95514b0e5895f0fc59e2b90a413c01fb",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_a0ff9fcdc62344c98b6e2e2142c9c791.mp3"
+    },
+    {
+      "filename": "dcc0a7_a6a11390468c48c1aa39d86b81aeb3ab.mp3",
+      "size": 17749306,
+      "sha256": "63a9fe61b05f0b9dc479b65c4a7d1789a8c8b80d5d835e3e2ec5f698152711ad",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_a6a11390468c48c1aa39d86b81aeb3ab.mp3"
+    },
+    {
+      "filename": "dcc0a7_af52e306772c4264838de670fd5a7cc5.mp3",
+      "size": 37548451,
+      "sha256": "2ef27a48a5f7f6e53d8ed691c5ceb4475b708ed1365de5f5237925bfc19a7394",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_af52e306772c4264838de670fd5a7cc5.mp3"
+    },
+    {
+      "filename": "dcc0a7_f53c4202966d4942a86a397bbdbc3f9b.mp3",
+      "size": 22384892,
+      "sha256": "32a39616a5d3d930aa3c61cd4ee8778da8c727bbd3628a0159cbdc7fa60e492b",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_f53c4202966d4942a86a397bbdbc3f9b.mp3"
+    },
+    {
+      "filename": "dcc0a7_f60ae57a671d4a6bace1c1789f8eb372.mp3",
+      "size": 20510972,
+      "sha256": "00d24334aef6b553e2553ff372364c5dfafaf69d98d5619d6effb707a3fa1ec3",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_f60ae57a671d4a6bace1c1789f8eb372.mp3"
+    },
+    {
+      "filename": "dcc0a7_fce66fb1adf6408db020971b9673a93a.mp3",
+      "size": 36807084,
+      "sha256": "f013b227edb33896c03ec8e7bc60bd8468c0ae391732febae3726c337aad57ad",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_fce66fb1adf6408db020971b9673a93a.mp3"
+    },
+    {
+      "filename": "dcc0a7_fd9ac9ffadc846b6aa0763ea25edea53.mp3",
+      "size": 46933515,
+      "sha256": "edd0527531be1e6cdbb15371bad473c204d1a0970c66775821fea2b9484e7e44",
+      "url": "https://static.wixstatic.com/mp3/dcc0a7_fd9ac9ffadc846b6aa0763ea25edea53.mp3"
+    },
+    {
+      "filename": "payment-original.png",
+      "url": "https://static.wixstatic.com/media/dcc0a7_8ebf1f7ae7d94e91a78d442f87e06c3d~mv2.png",
+      "size": 1590361,
+      "sha256": "b0025bf0aca5424ee320fa1a0d94c88a4515576f44ef7134f80a645a88a6fe61"
+    }
+  ]
+}
