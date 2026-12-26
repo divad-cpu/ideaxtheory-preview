@@ -55,3 +55,8 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
   .reading-table td+td{border-top:1px solid var(--line)}
   .article-body .attachment:has(.paper-summary){padding:.8rem}
 }
+/* Keep two subtitle lines clear of the diagrams when touch controls are visible. */
+@media(max-width:600px){
+  figure.media-player:has(video){container-type:inline-size}
+  .media-player video:not(:fullscreen){width:100%;height:calc(56.25cqw + 74px);object-fit:contain;object-position:center top;background:#0b1d28}
+}
