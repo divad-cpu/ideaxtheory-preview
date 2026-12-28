@@ -12,6 +12,12 @@
       "headers": [
         { "key": "Content-Disposition", "value": "inline" }
       ]
+    },
+    {
+      "source": "/assets/media/:name.mp4",
+      "headers": [
+        { "key": "Content-Disposition", "value": "inline" }
+      ]
     }
   ],
   "redirects": [
