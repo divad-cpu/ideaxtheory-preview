@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>IdeaXTheory</title>
+  <defs>
+    <linearGradient id="violet" x2="0.8" y2="1">
+      <stop stop-color="#8172ca"/>
+      <stop offset="0.6" stop-color="#6359a3"/>
+      <stop offset="1" stop-color="#51468e"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#violet)"/>
+  <path fill="#d4ceff" d="M10 51q6-5 11-12l9-12 6 6-8 12q-4 6-11 6Z"/>
+  <path fill="#fbfaf8" d="M10 13h8q7 0 12 7l24 31h-8q-7 0-12-7Z"/>
+  <path fill="#eeecf8" d="M45 8Q47 19 57 21Q47 23 45 33Q43 23 33 21Q43 19 45 8Z"/>
+</svg>
