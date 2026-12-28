@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/",
+      "headers": [
+        { "key": "Cache-Control", "value": "private, no-store" }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "cookie", "key": "ixt_lang", "value": "no" }],
+      "destination": "/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "cookie", "key": "ixt_lang", "value": "en" }],
+      "destination": "/en/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "NO" }],
+      "destination": "/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "destination": "/en/index.html",
+      "permanent": false
+    }
+  ]
+}
