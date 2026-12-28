@@ -48,13 +48,12 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 .foot p{margin:6px 0 0}
 @media(max-width:760px){
   .foot{
-    display:grid;
-    grid-template-columns:auto 1fr;
-    gap:0 clamp(20px,9vw,60px);
+    flex-flow:row wrap;
+    gap:0 16px;
     padding:28px 0;
   }
-  .foot>div{grid-column:1/-1;margin-bottom:16px}
-  .foot>a{padding:13px 0;justify-self:start}
+  .foot>div{flex-basis:100%;margin-bottom:16px}
+  .foot>a{padding:13px 0}
 }
 
 /* Article editions */
