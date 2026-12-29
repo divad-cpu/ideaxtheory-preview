@@ -52,7 +52,8 @@
     let storageAvailable = true
     function describeSelection(collection, count) {
       const heading = no ? 'Valgt samling · ' : 'Selected collection · '
-      const name = languageNames[downloadLanguage()] + ' (' + count + ')'
+      const language = downloadLanguage()
+      const name = languageNames[language] + ' (' + count + ')'
       const prefix = automatic.checked
         ? (no ? 'PDF-menyen følger sidespråket · ' : 'The PDF menu follows the page language · ')
         : (no ? 'Du har valgt ' : 'You chose ')
@@ -63,14 +64,29 @@
       } else if (!automatic.checked) {
         storage = no ? ' Nettleseren husker valget.' : ' Your browser remembers this choice.'
       }
-      if (hint.textContent === heading + collection + '\n' + prefix + name + suffix + storage) return
+      // Read the localized labels after the selected collection's actions are ready.
+      const group = panel.querySelector('.bundle-actions[data-language="'+language+'"]')
+      const archives = Array.from(group.children, action =>
+        action.querySelector('span').textContent + ' ' + action.querySelector('small').textContent)
+      const summary = heading + collection + '\n' + prefix + name + suffix + storage
+      if (hint.textContent === summary + '\n' + archives.join(' ')) return
       const title = document.createElement('strong')
       title.style.cssText = 'color:var(--accent);font-size:inherit;font-weight:650'
       title.textContent = collection
       const active = title.cloneNode(false)
       active.style.whiteSpace = 'nowrap'
       active.textContent = name
-      hint.replaceChildren(heading, title, '\n' + prefix, active, suffix + storage)
+      const sizes = document.createElement('span')
+      sizes.className = 'bundle-sizes'
+      sizes.style.cssText = 'display:flex;flex-wrap:wrap;gap:0 1rem'
+      archives.forEach((archive, index) => {
+        const item = document.createElement('span')
+        item.style.whiteSpace = 'nowrap'
+        item.textContent = archive
+        if (index) sizes.append(' ')
+        sizes.append(item)
+      })
+      hint.replaceChildren(heading, title, '\n' + prefix, active, suffix + storage + '\n', sizes)
     }
 
     function updateCounts() {
@@ -114,7 +130,6 @@
     })
     function selectCollection() {
       clear()
-      updateCounts()
       const option = menu.selectedOptions[0]
       const all = option.value === 'all'
       const sizes = all ? null : JSON.parse(option.dataset.sizes)
@@ -138,6 +153,7 @@
           return button
         }))
       }
+      updateCounts()
     }
     menu.addEventListener('change', selectCollection)
     function restoreLanguage() {
