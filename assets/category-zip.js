@@ -51,7 +51,7 @@
 
     let storageAvailable = true
     function describeSelection(collection, count) {
-      const heading = (no ? 'Valgt samling · ' : 'Selected collection · ') + collection + '\n'
+      const heading = no ? 'Valgt samling · ' : 'Selected collection · '
       const name = languageNames[downloadLanguage()] + ' (' + count + ')'
       const prefix = automatic.checked
         ? (no ? 'PDF-menyen følger sidespråket · ' : 'The PDF menu follows the page language · ')
@@ -63,11 +63,14 @@
       } else if (!automatic.checked) {
         storage = no ? ' Nettleseren husker valget.' : ' Your browser remembers this choice.'
       }
-      if (hint.textContent === heading + prefix + name + suffix + storage) return
-      const active = document.createElement('strong')
-      active.style.cssText = 'color:var(--accent);font-size:inherit;font-weight:650;white-space:nowrap'
+      if (hint.textContent === heading + collection + '\n' + prefix + name + suffix + storage) return
+      const title = document.createElement('strong')
+      title.style.cssText = 'color:var(--accent);font-size:inherit;font-weight:650'
+      title.textContent = collection
+      const active = title.cloneNode(false)
+      active.style.whiteSpace = 'nowrap'
       active.textContent = name
-      hint.replaceChildren(heading + prefix, active, suffix + storage)
+      hint.replaceChildren(heading, title, '\n' + prefix, active, suffix + storage)
     }
 
     function updateCounts() {
