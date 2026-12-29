@@ -219,6 +219,7 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 
 /* Highlight the current category on listings and within articles. */
 .article-menu .current-topic,.article-links a[aria-current],.footer-topics a[aria-current]{
+  font-size:.92rem;
   font-weight:700;
   text-decoration-line:underline;
   text-decoration-thickness:2px;
