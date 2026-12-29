@@ -31,8 +31,20 @@
       }
       selection.textContent = menu.selectedOptions[0].text.replace(/ (\(\d+\))$/, '\u00a0$1')
     }
-    panel.querySelectorAll('input[name="pdf-language"]').forEach(radio =>
-      radio.addEventListener('change', updateCounts))
+    // Only a manual change overrides the page language. Keep this separate from ixt_lang.
+    const preference = 'ideaxtheory.pdfLanguage'
+    const radios = Array.from(panel.querySelectorAll('input[name="pdf-language"]'))
+    for (const radio of radios) {
+      radio.autocomplete = 'off'
+      radio.addEventListener('change', () => {
+        updateCounts()
+        try {
+          localStorage.setItem(preference, radio.value)
+        } catch {
+          // The menu still works on this page when storage is unavailable.
+        }
+      })
+    }
     const rows = Array.from(panel.querySelectorAll('.bundle-actions'), group => {
       const language = group.dataset.language
       const radio = panel.querySelector('input[value="'+language+'"]')
@@ -69,8 +81,18 @@
       }
     }
     menu.addEventListener('change', selectCollection)
-    window.addEventListener('pageshow', selectCollection)
-    selectCollection()
+    function restoreLanguage() {
+      try {
+        const saved = localStorage.getItem(preference)
+        const radio = radios.find(input => input.value === saved)
+        if (radio) radio.checked = true
+      } catch {
+        // Keep the current selection if browser storage is blocked.
+      }
+      selectCollection()
+    }
+    window.addEventListener('pageshow', restoreLanguage)
+    restoreLanguage()
     menu.hidden = false
   }
   panel.addEventListener('change', clear)
