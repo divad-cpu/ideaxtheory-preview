@@ -6,6 +6,11 @@
   const menu = panel.querySelector('.bundle-menu')
   const status = panel.querySelector('.bundle-status')
   const no = document.documentElement.lang === 'no'
+  const pageLanguage = no ? 'no' : 'en'
+  function downloadLanguage() {
+    const value = panel.querySelector('input:checked').value
+    return value === 'auto' ? pageLanguage : value
+  }
   const decode = value => Uint8Array.from(atob(value), c => c.charCodeAt(0))
   function clear() {
     const link = status.querySelector('a')
@@ -23,7 +28,23 @@
     const names = new Map(Array.from(menu.options, option => [option, option.text]))
     const total = Array.from(menu.options).filter(option => !option.value.startsWith('article-')).reduce((sum, option) =>
       sum + Number(option.dataset.count || 0), 0)
+    const automatic = document.createElement('input')
+    automatic.type = 'radio'
+    automatic.name = 'pdf-language'
+    automatic.value = 'auto'
+    const label = document.createElement('label')
+    label.style.flexBasis = '100%'
+    const caption = document.createTextNode('')
+    label.append(automatic, caption)
+    panel.querySelector('.bundle-languages').prepend(label)
+
     function updateCounts() {
+      const selected = menu.selectedOptions[0]
+      const count = selected.value === 'all' ? total : Number(selected.dataset.count)
+      caption.data = (no ? 'Følg sidespråket · Norsk' : 'Follow page language · English') + ' (' + count + ')'
+      // Manual language groups are shown by the existing radio styles.
+      const pageGroup = panel.querySelector('[data-language="'+pageLanguage+'"]')
+      pageGroup.style.display = automatic.checked ? 'flex' : ''
       const multiplier = panel.querySelector('input:checked').value === 'both' ? 2 : 1
       for (const [option, name] of names) {
         const count = option.value === 'all' ? total : Number(option.dataset.count)
@@ -39,7 +60,8 @@
       radio.addEventListener('change', () => {
         updateCounts()
         try {
-          localStorage.setItem(preference, radio.value)
+          if (radio === automatic) localStorage.removeItem(preference)
+          else localStorage.setItem(preference, radio.value)
         } catch {
           // The menu still works on this page when storage is unavailable.
         }
@@ -84,13 +106,14 @@
     function restoreLanguage() {
       try {
         const saved = localStorage.getItem(preference)
-        const radio = radios.find(input => input.value === saved)
-        if (radio) radio.checked = true
+        const radio = radios.find(input => input.value === saved) || automatic
+        radio.checked = true
       } catch {
         // Keep the current selection if browser storage is blocked.
       }
       selectCollection()
     }
+    automatic.checked = true
     window.addEventListener('pageshow', restoreLanguage)
     restoreLanguage()
     menu.hidden = false
@@ -114,7 +137,7 @@
     }
     try {
       const data = await (await get(manifest)).json()
-      const language = panel.querySelector('input:checked').value
+      const language = downloadLanguage()
       const spec = data.groups[language][button.dataset.style]
       const chunks = []
       let done = 0
