@@ -1,24 +1,49 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const input = document.querySelector('[data-search]');
+  const input = document.querySelector('input[data-search]');
+  if (!input) return;
   const buttons = [...document.querySelectorAll('[data-filter]')];
   const cards = [...document.querySelectorAll('[data-card]')];
+  const groups = [...document.querySelectorAll('.topic-group')];
   const status = document.querySelector('[data-search-status]');
   const empty = document.querySelector('[data-search-empty]');
-  if (!input) return;
+  const tags = document.querySelector('select[data-tag]');
+  const no = document.documentElement.lang === 'no';
   let category = 'all';
+  if (tags) {
+    const requested = new URLSearchParams(location.search).get('tag');
+    if ([...tags.options].some(option => option.value === requested)) tags.value = requested;
+  }
   function update() {
     const query = input.value.trim().toLocaleLowerCase();
+    const tag = tags?.value;
     let visible = 0;
     for (const card of cards) {
-      card.hidden = !(card.dataset.search.includes(query) &&
-        (category === 'all' || card.dataset.category === category));
-      if (!card.hidden) visible += 1;
+      const data = card.dataset;
+      card.hidden = !(data.search.includes(query) &&
+        (!tag || data.tags.split(' ').includes(tag)) && (category === 'all' || data.category === category));
+      if (!card.hidden) visible++;
     }
-    if (status) status.textContent = document.documentElement.lang === 'no'
+    for (const group of groups) group.hidden = !group.querySelector('[data-card]:not([hidden])');
+    if (status) status.textContent = no
       ? `${visible} av ${cards.length} artikler` : `${visible} of ${cards.length} articles`;
     if (empty) empty.hidden = visible > 0;
+    if (tags) {
+      const link = document.querySelector('.languages a');
+      const url = new URL(link.href);
+      if (tag) url.searchParams.set('tag',tag);
+      else url.searchParams.delete('tag');
+      if (document.querySelector('#explore')) url.hash = tag ? 'explore' : '';
+      link.href = url.href;
+    }
   }
   input.addEventListener('input', update);
+  tags?.addEventListener('change', () => {
+    const url = new URL(location.href);
+    if (tags.value) url.searchParams.set('tag',tags.value);
+    else url.searchParams.delete('tag');
+    history.replaceState(null,'',url);
+    update();
+  });
   for (const button of buttons) button.addEventListener('click', () => {
     category = button.dataset.filter;
     for (const candidate of buttons) candidate.setAttribute('aria-pressed', String(candidate === button));
