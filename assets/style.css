@@ -301,7 +301,7 @@ footer{border-top:1px solid var(--line)}
 .bundle-actions :is(a,button):focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 /* Override the inline summary styles without changing the download controls. */
 .bundle-sizes > :is(a,button){padding-inline:.4rem!important;border-radius:.4rem}
-.bundle-sizes > :is(a,button):focus-visible{background:var(--matrix)!important;color:var(--paper)!important}
+.bundle-sizes > :is(a,button):is(.is-pressed,:focus-visible){background:var(--matrix)!important;color:var(--paper)!important}
 @media (hover:hover){
   .bundle-sizes > :is(a,button):hover{background:var(--matrix)!important;color:var(--paper)!important}
 }

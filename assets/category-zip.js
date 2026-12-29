@@ -88,6 +88,14 @@
         const icon = action.querySelector('svg').cloneNode(true)
         icon.style.cssText = 'width:1em;height:1em;flex:none;margin-inline-end:.35em'
         item.append(icon, archive)
+        // Give immediate touch feedback without delaying scrolling or the native click.
+        item.addEventListener('pointerdown', event => {
+          if (event.isPrimary && event.pointerType === 'touch') item.classList.add('is-pressed')
+        })
+        const release = () => item.classList.remove('is-pressed')
+        for (const type of ['pointerup', 'pointercancel', 'lostpointercapture', 'pointerleave']) {
+          item.addEventListener(type, release)
+        }
         if (index) sizes.append(' ')
         sizes.append(item)
       })
