@@ -218,7 +218,7 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 }
 
 /* Highlight the current category on listings and within articles. */
-.article-links a[aria-current],.footer-topics a[aria-current]{
+.article-menu .current-topic,.article-links a[aria-current],.footer-topics a[aria-current]{
   font-weight:700;
   text-decoration-line:underline;
   text-decoration-thickness:2px;
@@ -231,8 +231,7 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
   background:var(--pale);
   border-radius:.55rem;
   color:#51438a;
-  font-weight:700;
-  line-height:1.35;
+  line-height:1.5;
   text-wrap:balance;
 }
 .article-menu summary::after{flex-shrink:0}
