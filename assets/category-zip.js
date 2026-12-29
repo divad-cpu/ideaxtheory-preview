@@ -21,7 +21,7 @@
     menu.before(picker)
     picker.append(selection, menu)
     const names = new Map(Array.from(menu.options, option => [option, option.text]))
-    const total = Array.from(menu.options).reduce((sum, option) =>
+    const total = Array.from(menu.options).filter(option => !option.value.startsWith('article-')).reduce((sum, option) =>
       sum + Number(option.dataset.count || 0), 0)
     function updateCounts() {
       const multiplier = panel.querySelector('input:checked').value === 'both' ? 2 : 1
