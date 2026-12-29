@@ -283,6 +283,7 @@ footer{border-top:1px solid var(--line)}
 }
 
 /* Document bundles */
+.article-end + .pdf-bundles{margin-top:1.5rem}
 .pdf-bundles{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:0 0 1.5rem;padding:1.1rem 1.25rem;border:1px solid var(--line);border-radius:.8rem;background:var(--panel)}
 .pdf-bundles strong{font-size:1.1rem;color:var(--ink)}
 .bundle-languages{display:flex;flex-wrap:wrap;gap:0 .9rem;margin-top:.25rem}
