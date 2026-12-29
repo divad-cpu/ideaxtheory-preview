@@ -82,7 +82,10 @@
       archives.forEach((archive, index) => {
         const item = document.createElement('span')
         item.style.whiteSpace = 'nowrap'
-        item.textContent = archive
+        const [label, value] = archive.split(' · ')
+        const size = title.cloneNode(false)
+        size.textContent = value
+        item.append(label + ' · ', size)
         if (index) sizes.append(' ')
         sizes.append(item)
       })
