@@ -81,10 +81,13 @@
       sizes.style.cssText = 'display:flex;flex-wrap:wrap;gap:0 1rem'
       archives.forEach((archive, index) => {
         // Reuse the download link or the delegated ZIP builder for this selection.
-        const item = group.children[index].cloneNode(false)
+        const action = group.children[index]
+        const item = action.cloneNode(false)
         item.style.cssText = active.style.cssText + ';font-family:inherit;line-height:inherit;background:none;border:0;padding:0;min-height:2.5rem;display:inline-flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:.2em'
         item.setAttribute('aria-label', (no ? 'Last ned ' : 'Download ') + archive)
-        item.textContent = archive
+        const icon = action.querySelector('svg').cloneNode(true)
+        icon.style.cssText = 'width:1em;height:1em;flex:none;margin-inline-end:.35em'
+        item.append(icon, archive)
         if (index) sizes.append(' ')
         sizes.append(item)
       })
