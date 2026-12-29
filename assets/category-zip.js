@@ -1,11 +1,10 @@
 // The build supplies ZIP headers, the offline index and the central directory.
 // Only the requested PDFs are fetched, in groups of three to bound memory use.
 (() => {
-  const panel = document.querySelector('[data-category-zip]')
+  const panel = document.querySelector('[data-category-zip], [data-downloads]')
   if (!panel) return
-  const manifest = new URL(panel.dataset.categoryZip, location.href)
+  const menu = panel.querySelector('.bundle-menu')
   const status = panel.querySelector('.bundle-status')
-  const controls = panel.querySelectorAll('button,input')
   const no = document.documentElement.lang === 'no'
   const decode = value => Uint8Array.from(atob(value), c => c.charCodeAt(0))
   function clear() {
@@ -13,11 +12,54 @@
     if (link) URL.revokeObjectURL(link.href)
     status.replaceChildren()
   }
+  if (menu) {
+    const rows = Array.from(panel.querySelectorAll('.bundle-actions'), group => {
+      const language = group.dataset.language
+      const radio = panel.querySelector('input[value="'+language+'"]')
+      const text = radio.parentElement.lastChild
+      const original = text.textContent
+      const links = Array.from(group.querySelectorAll('a'))
+      return {group, language, text, original, links}
+    })
+    function selectCollection() {
+      clear()
+      const option = menu.selectedOptions[0]
+      const all = option.value === 'all'
+      const sizes = all ? null : JSON.parse(option.dataset.sizes)
+      for (const {group, language, text, original, links} of rows) {
+        if (all) {
+          text.textContent = original
+          group.replaceChildren(...links)
+          continue
+        }
+        const count = Number(option.dataset.count) * (language === 'both' ? 2 : 1)
+        text.textContent = original.replace(/\(\d+\)$/, '('+count+')')
+        group.replaceChildren(...links.map((link, i) => {
+          const button = document.createElement('button')
+          button.type = 'button'
+          button.dataset.style = i
+          button.append(...link.cloneNode(true).childNodes)
+          const size = 'ZIP · '+sizes[language][i]
+          button.querySelector('small').textContent = size
+          const style = button.querySelector('span').textContent
+          button.setAttribute('aria-label', [style, option.text, text.textContent, size].join(' – '))
+          return button
+        }))
+      }
+    }
+    menu.addEventListener('change', selectCollection)
+    window.addEventListener('pageshow', selectCollection)
+    selectCollection()
+    menu.hidden = false
+  }
   panel.addEventListener('change', clear)
   panel.addEventListener('click', async event => {
     const button = event.target.closest('button[data-style]')
     if (!button || button.disabled) return
     clear()
+    const controls = panel.querySelectorAll('button,input,select')
+    const path = menu ? panel.dataset.downloads + menu.value + '.json' : panel.dataset.categoryZip
+    const manifest = new URL(path, location.href)
     controls.forEach(el => { el.disabled = true })
     status.textContent = no ? 'Klargjør ZIP-fil …' : 'Preparing ZIP …'
     const controller = new AbortController()
