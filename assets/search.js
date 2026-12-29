@@ -53,6 +53,17 @@ document.addEventListener('DOMContentLoaded', () => {
       link.href = url.href;
     }
   }
+  // Returning to the archive on the same page must also clear local filters.
+  if (document.querySelector('#explore')) {
+    for (const link of document.querySelectorAll('a[data-archive]')) {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        input.value = '';
+        if (tags) tags.value = '';
+        buttons.find(button => button.dataset.filter === 'all')?.click();
+      });
+    }
+  }
   input.addEventListener('input', update);
   tags?.addEventListener('change', () => {
     const url = new URL(location.href);
