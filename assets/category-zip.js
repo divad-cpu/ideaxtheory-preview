@@ -80,12 +80,8 @@
       sizes.className = 'bundle-sizes'
       sizes.style.cssText = 'display:flex;flex-wrap:wrap;gap:0 1rem'
       archives.forEach((archive, index) => {
-        const item = document.createElement('span')
-        item.style.whiteSpace = 'nowrap'
-        const [label, value] = archive.split(' · ')
-        const size = title.cloneNode(false)
-        size.textContent = value
-        item.append(label + ' · ', size)
+        const item = active.cloneNode(false)
+        item.textContent = archive
         if (index) sizes.append(' ')
         sizes.append(item)
       })
