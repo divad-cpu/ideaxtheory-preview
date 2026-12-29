@@ -1,4 +1,21 @@
 document.addEventListener('DOMContentLoaded', () => {
+  const menu = document.querySelector('header .article-menu');
+  if (menu) {
+    const closeOutside = event => {
+      if (menu.open && !menu.contains(event.target)) menu.open = false;
+    };
+    document.addEventListener('pointerdown', closeOutside);
+    document.addEventListener('focusin', closeOutside);
+    document.addEventListener('keydown', event => {
+      if (menu.open && event.key === 'Escape') {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+    menu.addEventListener('click', event => {
+      if (event.target.closest('a')) menu.open = false;
+    });
+  }
   const input = document.querySelector('input[data-search]');
   if (!input) return;
   const buttons = [...document.querySelectorAll('[data-filter]')];
