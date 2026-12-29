@@ -36,7 +36,18 @@
     label.style.flexBasis = '100%'
     const caption = document.createTextNode('')
     label.append(automatic, caption)
-    panel.querySelector('.bundle-languages').prepend(label)
+    const languages = panel.querySelector('.bundle-languages')
+    languages.prepend(label)
+    const hint = document.createElement('small')
+    hint.id = 'pdf-language-hint'
+    hint.style.cssText = 'display:block;color:var(--muted);font-size:.875rem;line-height:1.5'
+    languages.after(hint)
+    languages.setAttribute('aria-describedby', hint.id)
+    function describeStorage(available) {
+      hint.textContent = available
+        ? (no ? 'Nettleseren husker språkvalget ditt for PDF-er.' : 'Your browser remembers your PDF language choice.')
+        : (no ? 'Nettleseren kan ikke lagre språkvalget ditt.' : 'Your browser can’t save your language choice.')
+    }
 
     function updateCounts() {
       const selected = menu.selectedOptions[0]
@@ -62,8 +73,9 @@
         try {
           if (radio === automatic) localStorage.removeItem(preference)
           else localStorage.setItem(preference, radio.value)
+          describeStorage(true)
         } catch {
-          // The menu still works on this page when storage is unavailable.
+          describeStorage(false)
         }
       })
     }
@@ -108,8 +120,9 @@
         const saved = localStorage.getItem(preference)
         const radio = radios.find(input => input.value === saved) || automatic
         radio.checked = true
+        describeStorage(true)
       } catch {
-        // Keep the current selection if browser storage is blocked.
+        describeStorage(false)
       }
       selectCollection()
     }
