@@ -319,3 +319,13 @@ footer{border-top:1px solid var(--line)}
   .pdf-bundles:has(.bundle-menu)>div:first-child{width:100%}
   .pdf-bundles:has(.bundle-menu){gap:.5rem}
 }
+
+/* Retain the native picker and let the selected name wrap on small screens. */
+.bundle-selection{display:none}
+@media(max-width:640px){
+  .bundle-picker{position:relative;margin-top:.65rem}
+  .bundle-selection{display:block;min-height:46px;padding:.65rem 2rem .65rem .7rem;border:1px solid var(--control);border-radius:.5rem;background:var(--paper);color:var(--ink);font:500 1rem/1.4 system-ui,sans-serif;overflow-wrap:anywhere}
+  .bundle-selection::after{content:"";position:absolute;right:.85rem;top:calc(50% - .35rem);width:.48rem;height:.48rem;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .bundle-picker .bundle-menu:not([hidden]){position:absolute;inset:0;height:100%;margin:0;opacity:0;cursor:pointer}
+  .bundle-picker:focus-within .bundle-selection{outline:2px solid var(--matrix);outline-offset:3px}
+}

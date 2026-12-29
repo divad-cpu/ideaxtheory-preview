@@ -13,6 +13,26 @@
     status.replaceChildren()
   }
   if (menu) {
+    const picker = document.createElement('div')
+    const selection = document.createElement('span')
+    picker.className = 'bundle-picker'
+    selection.className = 'bundle-selection'
+    selection.setAttribute('aria-hidden', 'true')
+    menu.before(picker)
+    picker.append(selection, menu)
+    const names = new Map(Array.from(menu.options, option => [option, option.text]))
+    const total = Array.from(menu.options).reduce((sum, option) =>
+      sum + Number(option.dataset.count || 0), 0)
+    function updateCounts() {
+      const multiplier = panel.querySelector('input:checked').value === 'both' ? 2 : 1
+      for (const [option, name] of names) {
+        const count = option.value === 'all' ? total : Number(option.dataset.count)
+        option.text = name + ' (' + count * multiplier + ')'
+      }
+      selection.textContent = menu.selectedOptions[0].text.replace(/ (\(\d+\))$/, '\u00a0$1')
+    }
+    panel.querySelectorAll('input[name="pdf-language"]').forEach(radio =>
+      radio.addEventListener('change', updateCounts))
     const rows = Array.from(panel.querySelectorAll('.bundle-actions'), group => {
       const language = group.dataset.language
       const radio = panel.querySelector('input[value="'+language+'"]')
@@ -23,6 +43,7 @@
     })
     function selectCollection() {
       clear()
+      updateCounts()
       const option = menu.selectedOptions[0]
       const all = option.value === 'all'
       const sizes = all ? null : JSON.parse(option.dataset.sizes)
@@ -42,7 +63,7 @@
           const size = 'ZIP · '+sizes[language][i]
           button.querySelector('small').textContent = size
           const style = button.querySelector('span').textContent
-          button.setAttribute('aria-label', [style, option.text, text.textContent, size].join(' – '))
+          button.setAttribute('aria-label', [style, names.get(option), text.textContent, size].join(' – '))
           return button
         }))
       }
