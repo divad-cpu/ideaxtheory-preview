@@ -80,7 +80,10 @@
       sizes.className = 'bundle-sizes'
       sizes.style.cssText = 'display:flex;flex-wrap:wrap;gap:0 1rem'
       archives.forEach((archive, index) => {
-        const item = active.cloneNode(false)
+        // Reuse the download link or the delegated ZIP builder for this selection.
+        const item = group.children[index].cloneNode(false)
+        item.style.cssText = active.style.cssText + ';font-family:inherit;line-height:inherit;background:none;border:0;padding:0;min-height:2.5rem;display:inline-flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:.2em'
+        item.setAttribute('aria-label', (no ? 'Last ned ' : 'Download ') + archive)
         item.textContent = archive
         if (index) sizes.append(' ')
         sizes.append(item)
