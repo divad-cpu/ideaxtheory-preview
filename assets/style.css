@@ -282,18 +282,26 @@ footer{border-top:1px solid var(--line)}
   .article-menu .current-topic{padding-inline:.5rem}
 }
 
-/* Bilingual document bundles */
+/* Document bundles */
 .pdf-bundles{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:0 0 1.5rem;padding:1.1rem 1.25rem;border:1px solid var(--line);border-radius:.8rem;background:var(--panel)}
 .pdf-bundles strong{font-size:1.1rem;color:var(--ink)}
-.pdf-bundles p{margin:.2rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
-.bundle-actions{display:flex;flex-wrap:wrap;gap:.65rem}
+.bundle-languages{display:flex;flex-wrap:wrap;gap:0 .9rem;margin-top:.25rem}
+.bundle-languages label{display:flex;align-items:center;gap:.35rem;min-height:44px;font-size:.9rem;cursor:pointer;color:var(--muted)}
+.bundle-languages input{width:1rem;height:1rem;accent-color:var(--matrix);margin:0}
+.bundle-languages label:has(:checked){color:var(--accent);font-weight:650}
+.bundle-languages input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.bundle-actions{display:none;flex-wrap:wrap;gap:.65rem}
+.pdf-bundles:has([value="both"]:checked) [data-language="both"],
+.pdf-bundles:has([value="no"]:checked) [data-language="no"],
+.pdf-bundles:has([value="en"]:checked) [data-language="en"]{display:flex}
 .bundle-actions a{display:flex;align-items:center;gap:.55rem;min-height:48px;padding:.6rem .85rem;border:1px solid var(--accent);border-radius:.55rem;color:var(--accent);background:var(--paper);font-size:.95rem;font-weight:650;text-decoration:none}
 .bundle-actions small{margin-left:auto;font-size:.82rem;font-weight:500;white-space:nowrap}
 .bundle-actions a:hover,.bundle-actions a:focus-visible{background:var(--matrix);color:var(--paper)}
 .bundle-actions a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media(max-width:640px){
   .pdf-bundles{padding:.85rem}
-  .bundle-actions{display:grid;width:100%}
+  .bundle-actions,.bundle-actions a{width:100%}
+  .bundle-languages label:first-child{flex-basis:100%}
   .bundle-actions a{padding:.55rem;gap:.4rem;font-size:.89rem}
   .bundle-actions small{font-size:.76rem}
 }
