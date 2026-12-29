@@ -43,10 +43,24 @@
     hint.style.cssText = 'display:block;color:var(--muted);font-size:.875rem;line-height:1.5'
     languages.after(hint)
     languages.setAttribute('aria-describedby', hint.id)
-    function describeStorage(available) {
-      hint.textContent = available
-        ? (no ? 'Nettleseren husker språkvalget ditt for PDF-er.' : 'Your browser remembers your PDF language choice.')
-        : (no ? 'Nettleseren kan ikke lagre språkvalget ditt.' : 'Your browser can’t save your language choice.')
+    hint.setAttribute('aria-live', 'polite')
+    hint.setAttribute('aria-atomic', 'true')
+    const languageNames = no
+      ? {no: 'norsk', en: 'engelsk', both: 'begge språk'}
+      : {no: 'Norwegian', en: 'English', both: 'both languages'}
+
+    function describeLanguage(available) {
+      const name = languageNames[downloadLanguage()]
+      const mode = automatic.checked
+        ? (no ? 'PDF-menyen følger sidespråket automatisk.' : 'The PDF menu follows the page language automatically.')
+        : (no ? 'Du har valgt ' + name + '.' : 'You chose ' + name + '.')
+      let storage = ''
+      if (!available) {
+        storage = no ? ' Nettleseren kan ikke lagre språkvalget ditt.' : ' Your browser can’t save your language choice.'
+      } else if (!automatic.checked) {
+        storage = no ? ' Nettleseren husker valget.' : ' Your browser remembers this choice.'
+      }
+      if (hint.textContent !== mode + storage) hint.textContent = mode + storage
     }
 
     function updateCounts() {
@@ -73,9 +87,9 @@
         try {
           if (radio === automatic) localStorage.removeItem(preference)
           else localStorage.setItem(preference, radio.value)
-          describeStorage(true)
+          describeLanguage(true)
         } catch {
-          describeStorage(false)
+          describeLanguage(false)
         }
       })
     }
@@ -120,9 +134,9 @@
         const saved = localStorage.getItem(preference)
         const radio = radios.find(input => input.value === saved) || automatic
         radio.checked = true
-        describeStorage(true)
+        describeLanguage(true)
       } catch {
-        describeStorage(false)
+        describeLanguage(false)
       }
       selectCollection()
     }
