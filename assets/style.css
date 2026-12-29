@@ -297,7 +297,10 @@ footer{border-top:1px solid var(--line)}
 .pdf-bundles:has([value="en"]:checked) [data-language="en"]{display:flex}
 .bundle-actions :is(a,button){display:flex;align-items:center;gap:.55rem;min-height:48px;padding:.6rem .85rem;border:1px solid var(--accent);border-radius:.55rem;color:var(--accent);background:var(--paper);font-size:.95rem;font-weight:650;text-decoration:none}
 .bundle-actions small{margin-left:auto;font-size:.82rem;font-weight:500;white-space:nowrap}
-.bundle-actions :is(a,button):hover,.bundle-actions :is(a,button):focus-visible{background:var(--matrix);color:var(--paper)}
+.bundle-actions :is(a,button):is(.is-pressed,:focus-visible){background:var(--matrix);color:var(--paper)}
+@media (hover:hover){
+  .bundle-actions :is(a,button):hover{background:var(--matrix);color:var(--paper)}
+}
 .bundle-actions :is(a,button):focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 /* Override the inline summary styles without changing the download controls. */
 .bundle-sizes > :is(a,button){padding-inline:.4rem!important;border-radius:.4rem}

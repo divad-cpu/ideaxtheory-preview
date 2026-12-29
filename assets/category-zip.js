@@ -17,6 +17,17 @@
     if (link) URL.revokeObjectURL(link.href)
     status.replaceChildren()
   }
+  function addTouchFeedback(item) {
+    // Give immediate touch feedback without delaying scrolling or the native click.
+    item.addEventListener('pointerdown', event => {
+      if (event.isPrimary && event.pointerType === 'touch') item.classList.add('is-pressed')
+    })
+    const release = () => item.classList.remove('is-pressed')
+    for (const type of ['pointerup', 'pointercancel', 'lostpointercapture', 'pointerleave']) {
+      item.addEventListener(type, release)
+    }
+  }
+  panel.querySelectorAll('.bundle-actions :is(a,button)').forEach(addTouchFeedback)
   if (menu) {
     const picker = document.createElement('div')
     const selection = document.createElement('span')
@@ -88,14 +99,7 @@
         const icon = action.querySelector('svg').cloneNode(true)
         icon.style.cssText = 'width:1em;height:1em;flex:none;margin-inline-end:.35em'
         item.append(icon, archive)
-        // Give immediate touch feedback without delaying scrolling or the native click.
-        item.addEventListener('pointerdown', event => {
-          if (event.isPrimary && event.pointerType === 'touch') item.classList.add('is-pressed')
-        })
-        const release = () => item.classList.remove('is-pressed')
-        for (const type of ['pointerup', 'pointercancel', 'lostpointercapture', 'pointerleave']) {
-          item.addEventListener(type, release)
-        }
+        addTouchFeedback(item)
         if (index) sizes.append(' ')
         sizes.append(item)
       })
@@ -163,6 +167,7 @@
           button.querySelector('small').textContent = size
           const style = button.querySelector('span').textContent
           button.setAttribute('aria-label', [style, names.get(option), text.textContent, size].join(' – '))
+          addTouchFeedback(button)
           return button
         }))
       }
