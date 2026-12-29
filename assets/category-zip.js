@@ -81,12 +81,12 @@
       const pageGroup = panel.querySelector('[data-language="'+pageLanguage+'"]')
       pageGroup.style.display = automatic.checked ? 'flex' : ''
       const multiplier = panel.querySelector('input:checked').value === 'both' ? 2 : 1
-      describeSelection(names.get(selected), count * multiplier)
       for (const [option, name] of names) {
         const count = option.value === 'all' ? total : Number(option.dataset.count)
         option.text = name + ' (' + count * multiplier + ')'
       }
-      selection.textContent = menu.selectedOptions[0].text.replace(/ (\(\d+\))$/, '\u00a0$1')
+      selection.textContent = selected.text.replace(/ (\(\d+\))$/, '\u00a0$1')
+      describeSelection(selection.textContent, count * multiplier)
     }
     // Only a manual change overrides the page language. Keep this separate from ixt_lang.
     const preference = 'ideaxtheory.pdfLanguage'
