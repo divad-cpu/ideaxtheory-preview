@@ -227,8 +227,9 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 
 /* Current category in the closed menu */
 .article-menu .current-topic{
-  padding-inline-start:.65rem;
-  border-inline-start:1px solid var(--line);
+  padding:.4rem .65rem;
+  background:var(--pale);
+  border-radius:.55rem;
   color:#51438a;
   font-weight:700;
   line-height:1.35;
@@ -243,5 +244,5 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
   .nav:has(.current-topic){row-gap:.45rem;column-gap:8px}
   .nav:has(.current-topic) nav>a{margin-left:auto;white-space:nowrap}
   .article-menu:has(.current-topic){min-width:0}
-  .article-menu .current-topic{padding-inline-start:.5rem}
+  .article-menu .current-topic{padding-inline:.5rem}
 }
