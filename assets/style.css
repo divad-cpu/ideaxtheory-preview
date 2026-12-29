@@ -130,6 +130,9 @@ footer{border-top:1px solid var(--line)}
 .article-body .attachment:has(.paper-summary){font-size:1.02rem;line-height:1.55;border-left:3px solid var(--matrix);margin:1rem 0}
 .attachment:has(.paper-summary) a{font-weight:650}
 .attachment:has(.pdf-download){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:1rem}
+.attachment .pdf-print{display:inline-flex;align-items:center;justify-self:start;gap:.45rem;min-height:44px;font-size:.95rem}
+.pdf-print svg{flex:none}
+.pdf-print,.pdf-print + .pdf-actions{margin-top:.65rem}
 .attachment .paper-summary{grid-column:1/-1}
 .pdf-actions,.podcast-actions,.video-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .7rem}
 .pdf-size,.podcast-size,.video-size{color:var(--muted);font-size:.88rem;font-variant-numeric:tabular-nums;white-space:nowrap}
