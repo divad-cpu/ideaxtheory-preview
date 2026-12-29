@@ -52,7 +52,7 @@
     function describeLanguage(available) {
       const name = languageNames[downloadLanguage()]
       const mode = automatic.checked
-        ? (no ? 'PDF-menyen følger sidespråket automatisk.' : 'The PDF menu follows the page language automatically.')
+        ? (no ? 'PDF-menyen følger sidespråket (' + name + ').' : 'The PDF menu follows the page language (' + name + ').')
         : (no ? 'Du har valgt ' + name + '.' : 'You chose ' + name + '.')
       let storage = ''
       if (!available) {
