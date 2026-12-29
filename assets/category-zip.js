@@ -51,16 +51,21 @@
 
     function describeLanguage(available) {
       const name = languageNames[downloadLanguage()]
-      const mode = automatic.checked
-        ? (no ? 'PDF-menyen følger sidespråket (' + name + ').' : 'The PDF menu follows the page language (' + name + ').')
-        : (no ? 'Du har valgt ' + name + '.' : 'You chose ' + name + '.')
+      const prefix = automatic.checked
+        ? (no ? 'PDF-menyen følger sidespråket (' : 'The PDF menu follows the page language (')
+        : (no ? 'Du har valgt ' : 'You chose ')
+      const suffix = automatic.checked ? ').' : '.'
       let storage = ''
       if (!available) {
         storage = no ? ' Nettleseren kan ikke lagre språkvalget ditt.' : ' Your browser can’t save your language choice.'
       } else if (!automatic.checked) {
         storage = no ? ' Nettleseren husker valget.' : ' Your browser remembers this choice.'
       }
-      if (hint.textContent !== mode + storage) hint.textContent = mode + storage
+      if (hint.textContent === prefix + name + suffix + storage) return
+      const active = document.createElement('strong')
+      active.style.cssText = 'color:var(--accent);font-size:inherit;font-weight:650'
+      active.textContent = name
+      hint.replaceChildren(prefix, active, suffix + storage)
     }
 
     function updateCounts() {
