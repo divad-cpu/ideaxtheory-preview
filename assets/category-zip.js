@@ -40,7 +40,7 @@
     languages.prepend(label)
     const hint = document.createElement('small')
     hint.id = 'pdf-language-hint'
-    hint.style.cssText = 'display:block;color:var(--muted);font-size:.875rem;line-height:1.5'
+    hint.style.cssText = 'display:block;color:var(--muted);font-size:.875rem;line-height:1.5;white-space:pre-line'
     languages.after(hint)
     languages.setAttribute('aria-describedby', hint.id)
     hint.setAttribute('aria-live', 'polite')
@@ -50,7 +50,8 @@
       : {no: 'Norwegian', en: 'English', both: 'both languages'}
 
     let storageAvailable = true
-    function describeLanguage(count) {
+    function describeSelection(collection, count) {
+      const heading = (no ? 'Valgt samling · ' : 'Selected collection · ') + collection + '\n'
       const name = languageNames[downloadLanguage()] + ' (' + count + ')'
       const prefix = automatic.checked
         ? (no ? 'PDF-menyen følger sidespråket · ' : 'The PDF menu follows the page language · ')
@@ -62,11 +63,11 @@
       } else if (!automatic.checked) {
         storage = no ? ' Nettleseren husker valget.' : ' Your browser remembers this choice.'
       }
-      if (hint.textContent === prefix + name + suffix + storage) return
+      if (hint.textContent === heading + prefix + name + suffix + storage) return
       const active = document.createElement('strong')
       active.style.cssText = 'color:var(--accent);font-size:inherit;font-weight:650;white-space:nowrap'
       active.textContent = name
-      hint.replaceChildren(prefix, active, suffix + storage)
+      hint.replaceChildren(heading + prefix, active, suffix + storage)
     }
 
     function updateCounts() {
@@ -77,7 +78,7 @@
       const pageGroup = panel.querySelector('[data-language="'+pageLanguage+'"]')
       pageGroup.style.display = automatic.checked ? 'flex' : ''
       const multiplier = panel.querySelector('input:checked').value === 'both' ? 2 : 1
-      describeLanguage(count * multiplier)
+      describeSelection(names.get(selected), count * multiplier)
       for (const [option, name] of names) {
         const count = option.value === 'all' ? total : Number(option.dataset.count)
         option.text = name + ' (' + count * multiplier + ')'
