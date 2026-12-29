@@ -49,21 +49,22 @@
       ? {no: 'norsk', en: 'engelsk', both: 'begge språk'}
       : {no: 'Norwegian', en: 'English', both: 'both languages'}
 
-    function describeLanguage(available) {
-      const name = languageNames[downloadLanguage()]
+    let storageAvailable = true
+    function describeLanguage(count) {
+      const name = languageNames[downloadLanguage()] + ' (' + count + ')'
       const prefix = automatic.checked
-        ? (no ? 'PDF-menyen følger sidespråket (' : 'The PDF menu follows the page language (')
+        ? (no ? 'PDF-menyen følger sidespråket · ' : 'The PDF menu follows the page language · ')
         : (no ? 'Du har valgt ' : 'You chose ')
-      const suffix = automatic.checked ? ').' : '.'
+      const suffix = '.'
       let storage = ''
-      if (!available) {
+      if (!storageAvailable) {
         storage = no ? ' Nettleseren kan ikke lagre språkvalget ditt.' : ' Your browser can’t save your language choice.'
       } else if (!automatic.checked) {
         storage = no ? ' Nettleseren husker valget.' : ' Your browser remembers this choice.'
       }
       if (hint.textContent === prefix + name + suffix + storage) return
       const active = document.createElement('strong')
-      active.style.cssText = 'color:var(--accent);font-size:inherit;font-weight:650'
+      active.style.cssText = 'color:var(--accent);font-size:inherit;font-weight:650;white-space:nowrap'
       active.textContent = name
       hint.replaceChildren(prefix, active, suffix + storage)
     }
@@ -76,6 +77,7 @@
       const pageGroup = panel.querySelector('[data-language="'+pageLanguage+'"]')
       pageGroup.style.display = automatic.checked ? 'flex' : ''
       const multiplier = panel.querySelector('input:checked').value === 'both' ? 2 : 1
+      describeLanguage(count * multiplier)
       for (const [option, name] of names) {
         const count = option.value === 'all' ? total : Number(option.dataset.count)
         option.text = name + ' (' + count * multiplier + ')'
@@ -88,14 +90,14 @@
     for (const radio of radios) {
       radio.autocomplete = 'off'
       radio.addEventListener('change', () => {
-        updateCounts()
         try {
           if (radio === automatic) localStorage.removeItem(preference)
           else localStorage.setItem(preference, radio.value)
-          describeLanguage(true)
+          storageAvailable = true
         } catch {
-          describeLanguage(false)
+          storageAvailable = false
         }
+        updateCounts()
       })
     }
     const rows = Array.from(panel.querySelectorAll('.bundle-actions'), group => {
@@ -139,9 +141,9 @@
         const saved = localStorage.getItem(preference)
         const radio = radios.find(input => input.value === saved) || automatic
         radio.checked = true
-        describeLanguage(true)
+        storageAvailable = true
       } catch {
-        describeLanguage(false)
+        storageAvailable = false
       }
       selectCollection()
     }
