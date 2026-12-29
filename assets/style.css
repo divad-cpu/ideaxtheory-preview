@@ -216,3 +216,11 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 @media(max-width:760px){
   .footer-topics{width:100%;margin:8px 0 20px;border-block:1px solid var(--line);padding:20px 0 12px}
 }
+
+/* Highlight the current category on listings and within articles. */
+.article-links a[aria-current],.footer-topics a[aria-current]{
+  font-weight:700;
+  text-decoration-line:underline;
+  text-decoration-thickness:2px;
+  text-underline-offset:.25em;
+}
