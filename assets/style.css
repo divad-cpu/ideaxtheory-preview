@@ -203,3 +203,16 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
   .article-links{left:0;transform:none}
   .nav:has(.article-menu){row-gap:.45rem;padding-bottom:.45rem}
 }
+
+/* Footer categories */
+.foot{padding-block:32px}
+.footer-topics{display:grid;column-gap:24px;font-size:.9rem;color:var(--ink)}
+.footer-topics strong{grid-column:1/-1;color:var(--purple);margin-bottom:6px}
+.footer-topics a{display:flex;align-items:center;min-height:44px;text-decoration:none;text-underline-offset:.25em}
+.footer-topics a:is(:hover,:focus-visible,[aria-current]){color:var(--purple);text-decoration:underline}
+@media(min-width:1040px){
+  .footer-topics{grid-template-columns:repeat(2,auto)}
+}
+@media(max-width:760px){
+  .footer-topics{width:100%;margin:8px 0 20px;border-block:1px solid var(--line);padding:20px 0 12px}
+}
