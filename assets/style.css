@@ -130,7 +130,11 @@ footer{border-top:1px solid var(--line)}
 .reading-table tbody th{background:var(--pale)}
 #reaction-table{scroll-margin-top:1rem}
 #reaction-table tbody tr{scroll-margin-top:1.5rem}
-#reaction-table tr:target{outline:2px solid var(--accent);outline-offset:-2px;background:var(--pale)}
+#reaction-table tr:target{background:var(--pale)}
+.illustration[id^="reaction-"],#reaction-ions-06{scroll-margin-top:1.5rem}
+#reaction-table tr:target,
+.illustration[id^="reaction-"]:target > svg,
+#reaction-ions-06:target{outline:2px solid var(--accent);outline-offset:-2px}
 #reaction-ions-06:target ~ [href="#reaction-row-05"],
 #reaction-ions-06:not(:target) ~ [href="#reaction-row-06"]{display:none}
 .reaction-back{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;font:600 .95rem/1.5 'DM Sans',sans-serif}
